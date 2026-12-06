@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Nilson–Arrington Connection — Political Pedigrees in Utah</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+.hc{background:#fff;border:1px solid var(--border);border-radius:8px;padding:16px 16px 10px;margin:18px 0}
+.hc h4{margin:0 0 4px;font-size:1.15rem;color:var(--ink)}
+.hc .hc-sub{margin:0 0 14px;color:var(--ink-dim);font-size:.95rem}
+.hc-row{display:grid;grid-template-columns:minmax(120px,38%) 1fr;gap:10px;align-items:center;margin:10px 0}
+.hc-lab{font-size:1rem;line-height:1.25;color:var(--ink)}
+.hc-track{position:relative;height:30px;background:var(--paper-card-2);border-radius:4px}
+.hc-bar{position:absolute;top:3px;bottom:3px;left:0;background:var(--leaf);border-radius:0 4px 4px 0;min-width:4px}
+.hc-bar.hm{background:repeating-linear-gradient(45deg,var(--leaf) 0 6px,#8fb39c 6px 10px)}
+.hc-bar.rng{background:#8fb39c;border-radius:4px}
+.hc-bar.no{background:var(--ink-dimmer)}
+.hc-val{position:absolute;top:50%;transform:translateY(-50%);font-weight:700;font-size:1rem;color:var(--ink);white-space:nowrap;padding-left:6px}
+.hc-note{font-size:.9rem;color:var(--ink-dim);margin:10px 0 0}
+.hc-key{font-size:.9rem;color:var(--ink-dim);margin:0 0 10px}
+.hc-key span{display:inline-block;width:14px;height:14px;vertical-align:-2px;margin:0 4px 0 10px;border-radius:2px}
+@media(max-width:600px){.hc-row{grid-template-columns:1fr}.hc-lab{font-size:.95rem}}
+</style>
+</head>
+<body>
+<div class="hbx-top"><div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="uhp-badge.png" alt="Utah Hive Politics logo"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-line-top">The people's publication. We investigate what's best for the public as a whole, not any party or special interest.</span></span></a></div>
+<div class="hbx-slim"><span>Political Pedigrees · PP 100.05</span><span><a href="index.html">← All family trees</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">← Hive library (every repo)</a></span></div></div>
+<header class="site"><div class="inner">
+  <div class="brand">The Weber County Hive · Political Pedigrees in Utah · Pedigree No. 3</div>
+  <h1>The Nilson–Arrington Connection</h1>
+  <div class="sub">A homebuilder's family, a commissioner's family, the people who work between them, and the companies that hold the land, traced through the public record. Weber County.</div>
+  <div class="navrow">
+    <button data-view="short">Short version</button>
+    <button data-view="deep">In-depth look</button>
+    <button data-view="deep" data-scroll-to="family-tree">Family tree</button>
+    <button data-view="deep" data-scroll-to="grew">How it grew</button>
+    <button data-view="deep" data-scroll-to="parks">Parks</button>
+    <button data-view="deep" data-scroll-to="gibson">Gibson tie</button>
+    <button data-view="deep" data-scroll-to="charts">Charts</button>
+    <button data-view="deep" data-scroll-to="pids">PIDs &amp; fees</button>
+    <button data-view="deep" data-scroll-to="votes">Votes</button>
+    <button data-view="deep" data-scroll-to="money">Money</button>
+    <button data-view="deep" data-scroll-to="companies">Companies</button>
+    <button data-view="deep" data-scroll-to="where">Map</button>
+    <button data-view="deep" data-scroll-to="checked">Checked 3 ways</button>
+    <button data-scroll-to="sources">Sources</button>
+    <button data-scroll-to="tips">Send a tip</button>
+  </div>
+</div></header>
+<nav class="crumbs"><div class="inner"><a href="index.html">Political Pedigrees</a> › The Nilson–Arrington Connection</div></nav>
+<main>
+<p class="dates">Posted: Dec. 6, 2026 · Updated: Dec. 6, 2026</p>
+
+<div class="hs-plain">New to this? <a class="hs-btn" href="nilson-arrington-plain.html">Read it in plain words</a> About 500 words.</div>
+<div class="viewswitch" id="top">
+  <button class="on" data-view="short">Short version</button>
+  <button data-view="deep">In-depth look</button>
+</div>
+
+<div class="view" id="view-short">
+<div class="box green">
+<strong>The short version.</strong>
+<ul class="card-list">
+<li><strong>Nilson Homes</strong> is an Ogden-area homebuilder. Its CEO, <strong>Jed Nilson</strong>, took over the company from his father, who founded it.</li>
+<li><strong>Sharon Arrington Bolos</strong> is a Weber County commissioner and a former West Haven mayor. Her brother <strong>Bryan Arrington</strong> has worked at Nilson Homes since 2015, by her own account.</li>
+<li>Nilson Homes or its staff came before Mayor Bolos's West Haven council at least 11 times, 2015–2018. Nilson matters came before the County Commission at least six times while she served on it. The Hive found no conflict disclosure in the minutes it reviewed.</li>
+<li>In February 2025, a new company, <strong>Nordic Management LLC</strong>, was formed. Within five weeks it was listed as manager of the older Nilson land and community companies. It is run by "Nordic Management Trust" at a Salt Lake City law firm's address. State filings don't name the people behind the trust.</li>
+<li>More companies managed by Nordic Management were formed on March 9, 2026 and Sept. 23, 2026, including two named Westbridge.</li>
+<li>Nilson's government relations director, <strong>Lacy Richards</strong>, has sat on the county's RAMP parks and arts board since 2020. Sharon Bolos's daughter, <strong>Alexis Jackson</strong>, was appointed to RAMP's parks committee in 2024.</li>
+<li>The in-depth look has the family tree, how each tie first shows up in the public record, the park history, the votes, the money and the land.</li>
+</ul>
+</div>
+
+<h2>Key facts</h2>
+<ul class="keyfacts">
+<li><strong>A family tie and the votes:</strong> Bryan Arrington, Sharon Bolos's brother, has worked at Nilson Homes since 2015. Nilson items came before bodies she led or sat on, 2015–2026, with no conflict disclosure in the minutes.</li>
+<li><strong>A new manager for the land companies:</strong> Nordic Management LLC was formed Feb. 4, 2025, and took over as manager of older Nilson companies on March 10 and 13, 2025. Bryan Arrington had earlier been listed on Nilson Land Holdings; today the registry lists Nordic Management and Jed Nilson.</li>
+<li><strong>Parks:</strong> Nilson's government relations director has been on the RAMP board since 2020, and was its chair in 2023. Bolos's daughter joined RAMP's parks committee in 2024.</li>
+<li><strong>Annexation:</strong> On Sept. 30, 2025, the commission voted to recommend annexing land into Plain City. Eighteen of the parcels belong to JDC Community LLC, a Nordic-managed company, and more than 20 rows belong to Nilson & Company.</li>
+<li><strong>Money:</strong> Nilson &amp; Company Inc gave Utah Forward PAC $20,000 on May 18, 2022. That PAC later gave to Bolos and Froerer.</li>
+<li><strong>The Gibson tie:</strong> Bolos's sister-in-law Ann Arrington and Mayor Steve Gibson serve on the same Pleasant View council. Steve Gibson is Jon Beesley's brother-in-law, and Beesley takes Bolos's Commission seat in January.</li>
+</ul>
+
+<h2>What the records show</h2>
+<table>
+<tr><th>Statement</th><th>Status</th></tr>
+<tr><td>Bryan Arrington is Sharon Bolos's brother and works at Nilson Homes.</td><td><span class="tag ok">Confirmed</span> Sharon Bolos's own message to the Hive (employed since 2015). Public comment from her brother Jeffrey Arrington ("he does still work there"). The mother's obituary names the siblings (Hive research, June 2026).</td></tr>
+<tr><td>Jeffrey Arrington is Sharon Bolos's brother.</td><td><span class="tag ok">Confirmed</span> Obituary of their mother, Kathleen Grose Arrington (Hive research, June 2026).</td></tr>
+<tr><td>Dean and Jordan Arrington, Sharon Bolos's nephews, have worked at Nilson Homes.</td><td><span class="tag ok">Confirmed</span> Hive research, June 2026 (Dean: Assistant Construction Manager, Jan. 2021–Dec. 2023; Jordan: part-time).</td></tr>
+<tr><td>Alexis Jackson is Sharon Bolos's daughter and is on RAMP's Recreation &amp; Parks Committee.</td><td><span class="tag ok">Confirmed</span> Hive research, June 2026. <a href="https://webercountyutah.gov/commission/documents/uploads/H1%20%20RAMP%20Appointments%202025%20resolution.pdf">County resolution, Sept. 24, 2024</a> (term Oct. 1, 2024–Sept. 30, 2027).</td></tr>
+<tr><td>Gus Bolos is Sharon Bolos's husband.</td><td><span class="tag ok">Confirmed</span> Her campaign website lists both as officers of Precision Care PC since 2005 (Hive research, May 2026).</td></tr>
+<tr><td>Lacy Richards is Nilson Homes' Director of Land Entitlement &amp; Government Relations.</td><td><span class="tag ok">Confirmed</span> Nilson Homes' April 2026 work-anniversary post (Hive research, June 2026). She presents Nilson projects to the county (<a href="https://www3.webercountyutah.gov/planning/documents/uploads/04-14-26%20minutes_Approved.pdf">April 14, 2026 minutes</a>).</td></tr>
+<tr><td>Mark Staples represents Nilson.</td><td><span class="tag ok">Confirmed</span> West Haven minutes, 2015–2018 (Hive research). Listed as agent for Nilson Land Holdings' McFarland rezone, Dec. 2026 (<a href="https://weber-county-hive.github.io/Transparency/westbridge-meadows.html">Westbridge case file</a>).</td></tr>
+<tr><td>David Bolos, Farr West mayor, is Gus Bolos's brother, Sharon Bolos's brother-in-law.</td><td><span class="tag ok">Confirmed</span> Hive research (May 2026).</td></tr>
+<tr><td>Ann Arrington, Pleasant View councilmember, is Sharon Bolos's sister-in-law.</td><td><span class="tag ok">Confirmed</span> Hive research (May 2026). Under "Declaration of Conflicts of Interest," the minutes record her saying, "my brother is the VP of Construction of Nilson Homes" (<a href="https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_3898810/File/city%20council/city%20council%202/cc/cc-2022-May%2010.pdf">Pleasant View minutes, May 10, 2022</a>). Her council seat is on the record (<a href="https://www.utah.gov/pmn/files/1403223.pdf">Pleasant View minutes, Jan. 13, 2026</a>).</td></tr>
+</table>
+</div>
+
+<div class="view" id="view-deep" hidden>
+
+<h2 id="family-tree">The family tree</h2>
+<p>Two families and the people who work between them. <strong>Gold</strong> = held elected or appointed office or a public board seat. <strong>Green</strong> = works for or runs a Nilson company. </p>
+<div class="tree-wrap">
+<svg viewBox="0 0 900 820" role="img" aria-label="Nilson and Arrington family tree" style="width:100%;height:auto;display:block">
+  <defs>
+    <linearGradient id="nbark" x1="0" x2="1"><stop offset="0" stop-color="#5b4027"/><stop offset="1" stop-color="#7a5636"/></linearGradient>
+    <radialGradient id="nleaf" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#3f8a60"/><stop offset="1" stop-color="#2f5a3a"/></radialGradient>
+  </defs>
+  <g fill="url(#nleaf)" opacity="0.96"><circle cx="450" cy="260" r="210"/><circle cx="240" cy="300" r="165"/><circle cx="660" cy="300" r="165"/><circle cx="330" cy="150" r="130"/><circle cx="570" cy="150" r="130"/><circle cx="450" cy="90" r="105"/></g>
+  <path d="M405 715 C412 600 420 500 430 400 L470 400 C480 500 488 600 495 715 Z" fill="url(#nbark)"/>
+  <path d="M405 715 C375 725 335 729 295 733 M495 715 C525 725 565 729 605 733" stroke="#5b4027" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <rect x="190" y="733" width="520" height="10" rx="5" fill="#d9a441"/>
+  <text x="450" y="790" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="22" letter-spacing="3" fill="#1c1c1a">WEBER COUNTY</text>
+
+  <!-- LEFT: Arrington / Bolos -->
+  <rect x="20" y="30" width="270" height="92" rx="12" fill="#d9a441" stroke="#faf7ef" stroke-width="3"/>
+  <text x="155" y="62" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-size="23" font-weight="700" fill="#1c1c1a">Alexis Jackson</text>
+  <text x="155" y="86" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" fill="#1c1c1a">Sharon's daughter</text>
+  <text x="155" y="106" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" fill="#1c1c1a">Roy council · RAMP parks</text>
+
+  <rect x="20" y="150" width="270" height="100" rx="12" fill="#d9a441" stroke="#faf7ef" stroke-width="3"/>
+  <text x="155" y="182" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-size="23" font-weight="700" fill="#1c1c1a">Sharon Arrington Bolos</text>
+  <text x="155" y="206" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" fill="#1c1c1a">County commissioner</text>
+  <text x="155" y="228" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" fill="#1c1c1a">ex-West Haven mayor</text>
+
+  <rect x="20" y="280" width="270" height="92" rx="12" fill="#cfe3d3" stroke="#faf7ef" stroke-width="3"/>
+  <text x="155" y="312" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-size="23" font-weight="700" fill="#1c1c1a">Bryan Arrington</text>
+  <text x="155" y="336" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" fill="#1c1c1a">Sharon's brother</text>
+  <text x="155" y="356" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" fill="#1c1c1a">Nilson Homes since 2015</text>
+
+  <rect x="20" y="400" width="270" height="92" rx="12" fill="#cfe3d3" stroke="#faf7ef" stroke-width="3"/>
+  <text x="155" y="432" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-size="21" font-weight="700" fill="#1c1c1a">Dean &amp; Jordan Arrington</text>
+  <text x="155" y="456" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" fill="#1c1c1a">Sharon's nephews</text>
+  <text x="155" y="476" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" fill="#1c1c1a">worked at Nilson Homes</text>
+
+  <rect x="20" y="520" width="270" height="92" rx="12" fill="#d9a441" stroke="#faf7ef" stroke-width="3"/>
+  <text x="155" y="552" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-size="21" font-weight="700" fill="#1c1c1a">David Bolos · Ann Arrington</text>
+  <text x="155" y="576" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" fill="#1c1c1a">Farr West mayor · Pleasant View</text>
+  <text x="155" y="596" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" fill="#1c1c1a">council · Sharon's in-laws</text>
+
+  <!-- RIGHT: Nilson -->
+  <rect x="610" y="30" width="270" height="92" rx="12" fill="#cfe3d3" stroke="#faf7ef" stroke-width="3"/>
+  <text x="745" y="62" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-size="23" font-weight="700" fill="#1c1c1a">Jed Nilson</text>
+  <text x="745" y="86" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" fill="#1c1c1a">Nilson Homes CEO</text>
+  <text x="745" y="106" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" fill="#1c1c1a">Nilson Land Holdings member</text>
+
+  <rect x="610" y="150" width="270" height="100" rx="12" fill="#cfe3d3" stroke="#faf7ef" stroke-width="3"/>
+  <text x="745" y="182" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-size="23" font-weight="700" fill="#1c1c1a">Bruce Nilson</text>
+  <text x="745" y="206" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" fill="#1c1c1a">Nilson Homes founder</text>
+  <text x="745" y="228" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" fill="#1c1c1a">Jed's father</text>
+
+  <rect x="610" y="280" width="270" height="92" rx="12" fill="#cfe3d3" stroke="#faf7ef" stroke-width="3"/>
+  <text x="745" y="312" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-size="23" font-weight="700" fill="#1c1c1a">Heather Nilson</text>
+  <text x="745" y="336" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" fill="#1c1c1a">Healing Collective Utah</text>
+  <text x="745" y="356" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" fill="#1c1c1a">secretary (2025)</text>
+
+  <rect x="610" y="400" width="270" height="92" rx="12" fill="#d9a441" stroke="#2f6b49" stroke-width="6"/>
+  <text x="745" y="432" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-size="23" font-weight="700" fill="#1c1c1a">Lacy Richards</text>
+  <text x="745" y="456" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" fill="#1c1c1a">Nilson gov't relations</text>
+  <text x="745" y="476" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" fill="#1c1c1a">ex-West Haven council · RAMP</text>
+
+  <rect x="610" y="520" width="270" height="92" rx="12" fill="#d9a441" stroke="#2f6b49" stroke-width="6"/>
+  <text x="745" y="552" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-size="23" font-weight="700" fill="#1c1c1a">Mike Ostermiller</text>
+  <text x="745" y="576" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" fill="#1c1c1a">Nilson Foundation treasurer</text>
+  <text x="745" y="596" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" fill="#1c1c1a">lobbyist · MIDA board</text>
+
+  <!-- CENTER: company -->
+  <rect x="320" y="600" width="260" height="100" rx="12" fill="#faf7ef" stroke="#1c1c1a" stroke-width="3"/>
+  <text x="450" y="632" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-size="24" font-weight="700" fill="#1c1c1a">Nilson Homes</text>
+  <text x="450" y="656" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" fill="#1c1c1a">Nilson and Company, 1977</text>
+  <text x="450" y="678" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" fill="#1c1c1a">Nordic Management LLC, 2025</text>
+</svg>
+</div>
+<p class="legend">Left: Sharon Bolos's family. Right: the Nilson family and the people who represent Nilson. Plates with a green border held a public seat and also work with Nilson or its nonprofits. Mark Staples and Bryan Bayles, who also represent Nilson before the county, are in the who's-who cards below.</p>
+
+<h2>The family and work lines</h2>
+<div class="mm-big"><pre class="mermaid">
+%%{init: {'flowchart': {'useMaxWidth': false, 'nodeSpacing': 45, 'rankSpacing': 60}, 'themeVariables': {'fontSize': '24px'}}}%%
+flowchart TB
+  KGA["Kathleen Grose Arrington<br/>mother (obituary)"]
+  KGA -->|daughter| SHARON["Sharon Arrington Bolos<br/>West Haven mayor,<br/>County Commission"]
+  KGA -->|son| BRYAN["Bryan Arrington<br/>Nilson Homes, 2015–"]
+  KGA -->|son| JEFF["Jeffrey Arrington"]
+  SHARON ---|married| GUS["Gus Bolos<br/>Precision Care PC"]
+  SHARON -->|daughter| ALEXIS["Alexis Jackson<br/>Roy council,<br/>RAMP parks 2024–27"]
+  BRYAN ---|nephews| NEPH["Dean &amp; Jordan Arrington<br/>worked at Nilson"]
+  GUS ---|brother| DAVID["David Bolos<br/>Farr West mayor"]
+  SHARON ---|sister-in-law| ANN["Ann Arrington<br/>Pleasant View council"]
+  BRYAN ==>|works at| NH["Nilson Homes"]
+  NEPH ==>|worked at| NH
+  JED["Jed Nilson<br/>CEO"] ==> NH
+  BRUCE["Bruce Nilson<br/>founder"] -->|son| JED
+  LACY["Lacy Richards<br/>gov't relations,<br/>RAMP board"] ==> NH
+  STAPLES["Mark Staples<br/>Nilson agent"] ==> NH
+  NH ==>|managed by, 2025–| NORDIC["Nordic Management LLC<br/>→ Nordic Management Trust"]
+  classDef office fill:#f6e3b8,stroke:#b9852a,stroke-width:3px,color:#1c1c1a;
+  classDef work fill:#cfe3d3,stroke:#2f6b49,stroke-width:3px,color:#1c1c1a;
+  classDef plain fill:#faf7ef,stroke:#8c8878,stroke-width:2px,color:#1c1c1a;
+  classDef check fill:#ffffff,stroke:#999,stroke-dasharray:6 4,color:#555;
+  ANN ---|same Pleasant View council| STEVE["Steve Gibson<br/>Pleasant View mayor"]
+  STEVE ---|married Dana Beesley,<br/>brother-in-law| BEES["Jon Beesley<br/>commissioner-elect"]
+  class SHARON,ALEXIS,DAVID,ANN,STEVE,BEES office;
+  class BRYAN,NEPH,JED,LACY,STAPLES,NH,NORDIC work;
+  class KGA,JEFF,GUS plain;
+  class BRUCE work;
+</pre></div>
+<p class="legend">"Nilson Homes" here means Nilson and Company LLC and the land companies around it.</p>
+
+<h2 id="grew">How it grew: where each tie first shows up in the public record</h2>
+<p>Each row is the earliest public record we have found for that tie. Tap a link to see the record.</p>
+<table>
+<tr><th>Year</th><th>What the record shows</th><th>Record</th></tr>
+<tr><td>1977</td><td>Nilson and Company is formed (today Nilson and Company LLC, Utah entity 686758-0160).</td><td>Utah business registry</td></tr>
+<tr><td>1999–2002</td><td>Jed Nilson starts as a new-home sales representative at Nilson Homes, then becomes sales and marketing director.</td><td><a href="https://about.me/jednilson">Jed Nilson profile</a></td></tr>
+<tr><td>2005</td><td>Sharon and Gus Bolos are officers of Precision Care PC.</td><td>Her campaign website (Hive research, May 2026)</td></tr>
+<tr><td>Dec. 2012</td><td>Mike Ostermiller registers as a Utah lobbyist (Realtor groups are among his clients).</td><td><a href="https://lobbyist.utah.gov/Search/PublicSearch">State lobbyist register</a></td></tr>
+<tr><td>2015</td><td>Bryan Arrington working at Nilson Homes.</td><td>Sharon Bolos's message to the Hive (June 2026)</td></tr>
+<tr><td>Apr. 2015–Oct. 2018</td><td>Nilson Homes or its executive Mark Staples appears before Mayor Bolos's West Haven City Council at least 11 times.</td><td><a href="https://westhavenut.gov/">West Haven agendas and minutes</a> (Hive research, June 2026)</td></tr>
+<tr><td>2019–2020</td><td>Nilson Land Development LLC (Sept. 9, 2019) and Nilson Land Holdings LLC (Jan. 2, 2020) are formed.</td><td>Utah business registry</td></tr>
+<tr><td>Oct. 2020</td><td>Lacy Richards is appointed to the RAMP Advisory Board.</td><td><a href="https://www.webercountyutah.gov/commission/documents/uploads/H1RAMP%20Appointments%202020.docx">County resolution, 2020</a></td></tr>
+<tr><td>Nov. 2020–2021</td><td>A Bruce Nilson sits on the Western Weber Planning Commission. <strong>Reader question:</strong> is he the Nilson Homes founder?</td><td><a href="https://www.webercountyutah.gov/planning/documents/uploads/2020-WWPC_Nov_10_Final.pdf">Nov. 10, 2020 minutes</a></td></tr>
+<tr><td>Jan. 2021</td><td>Dean Arrington starts at Nilson Homes as Assistant Construction Manager (to Dec. 2023).</td><td>Hive research, June 2026</td></tr>
+<tr><td>Oct. 12, 2021</td><td>Western Weber Planning Commission recommends the JDC Ranch rezone, 5-1. Applicant: JDC Ranch Properties, Jay V. Christensen; Nilson Homes agent Bryan Bayles.</td><td><a href="https://www.webercountyutah.gov/planning/documents/uploads/2021%20WWPC%20Nov%209%20Packet.pdf">Minutes, in Nov. 9, 2021 packet</a></td></tr>
+<tr><td>May 18, 2022</td><td>Nilson &amp; Company Inc gives Utah Forward PAC $20,000.</td><td><a href="https://disclosures.utah.gov/Search/AdvancedSearch">State campaign finance database, 2022 contributions</a></td></tr>
+<tr><td>Sept.–Dec. 2022</td><td>County approves the JDC Ranch rezone (Sept. 13) and its development agreement, 2-1 (Dec.).</td><td><a href="https://www.standard.net/news/local/2022/dec/21/weber-county-725-unit-housing-development-gets-green-light/">Standard-Examiner</a></td></tr>
+<tr><td>Oct. 2023</td><td>Lacy Richards is made chair of the RAMP Advisory Board.</td><td><a href="https://www.webercountyutah.gov/commission/documents/uploads/G1%20RAMP%20Appointments%202023%20resolution.docx">County resolution, 2023</a></td></tr>
+<tr><td>Aug. 1, 2023</td><td>Nilson matter before the County Commission; no disclosure in the minutes.</td><td>Commission minutes (Hive research, June 2026)</td></tr>
+<tr><td>Feb. 6, 2024</td><td>Land Drain Crossing Warranty Agreement with Nilson Homes (Froerer moved, Bolos seconded) and Orchards at JDC Ranch Phases 2–3 (115 units). No disclosure in the minutes.</td><td><a href="https://www.webercountyutah.gov/commission/documents/uploads/1-February%206,%202024%20Agenda.docx">Agenda</a> · <a href="https://www3.co.weber.ut.us/min_pdf/min_02062024.pdf">Minutes</a></td></tr>
+<tr><td>July 30, 2024</td><td>JDC Ranch raised to 1,000 homes; the county will look to the Weber Housing Authority to enforce the "attainable" homes.</td><td><a href="https://webercountyutah.gov/commission/documents/uploads/I2%20JDC%20Ranch%20ZMA%202024-07%20sr_CC.pdf">County staff report</a></td></tr>
+<tr><td>Sept. 24, 2024</td><td>Alexis Jackson appointed to RAMP's Recreation &amp; Parks Committee (Oct. 1, 2024–Sept. 30, 2027).</td><td><a href="https://webercountyutah.gov/commission/documents/uploads/H1%20%20RAMP%20Appointments%202025%20resolution.pdf">County resolution</a></td></tr>
+<tr><td>Oct. 31, 2024</td><td>Gov. Cox, state housing adviser Steve Waldrip, Jed Nilson and Commissioner Jim Harvey at the JDC Ranch groundbreaking.</td><td><a href="https://www.kuer.org/politics-government/2024-10-31/gov-cox-wants-35-000-new-starter-homes-the-first-12-are-underway-in-weber-county">KUER</a></td></tr>
+<tr><td>Feb. 4, 2025</td><td>Nordic Management LLC is formed. Manager: Nordic Management Trust, at the Fabian &amp; Clendenin law office, 95 S State St, Salt Lake City. Organizer: Bryant W. Jensen.</td><td>Certificate of Organization, entity 14541732-0160</td></tr>
+<tr><td>Mar. 10–13, 2025</td><td>Nordic Management becomes manager of older Nilson companies. Nilson Land Holdings and Nilson Land Development now list Nordic Management and member Jed Nilson.</td><td>Utah business registry (read Dec. 6, 2026)</td></tr>
+<tr><td>July 2025</td><td>Survey for Nilson Land Development and Nilson Land Holdings at 5688 S 5900 W, Hooper, "prior to possible purchase or split of the property."</td><td><a href="https://webercountyutah.gov/mounts/surveyorimages/Published%20Data/Filed%20Record%20of%20Surveys/8116.pdf">County survey #8116</a></td></tr>
+<tr><td>Aug. 2025</td><td>Healing Collective Utah formed: Jed Nilson, Heather Nilson, Mike Ostermiller and others.</td><td>Articles of incorporation (Hive research, June 2026)</td></tr>
+<tr><td>Aug. 12, 2025</td><td>Consent item: contract letting Nilson Homes improve road crossings over Bureau of Reclamation drains in JDC.</td><td><a href="https://www.utah.gov/pmn/files/1372631.pdf">Commission minutes</a></td></tr>
+<tr><td>Sept. 30, 2025</td><td>Commission recommends annexing three islands into Plain City. Section 2 includes 18 JDC Community LLC parcels and more than 20 Nilson &amp; Company rows. Staff said the same day that JDC Ranch "is not part of this annexation."</td><td><a href="https://www.webercountyutah.gov/news/documents/2025-plain-city-resolution-annexation.pdf">Exhibit A</a> · <a href="https://webercountyutah.gov/commission/documents/minutes/min_09302025.pdf">Minutes</a></td></tr>
+<tr><td>Feb. 3, 2026</td><td>Easement Encroachment Agreement with the Bureau of Reclamation and Nilson Homes, for subdivision work over existing drains.</td><td><a href="https://www.webercountyutah.gov/commission/documents/uploads/G5%20%20%20min0203%202026.pdf">Commission minutes</a></td></tr>
+<tr><td>Mar. 9, 2026</td><td>Six companies formed with Nordic Management as manager: 1740 Dev, 1740 FP, Bitton Estates Community, Harrisville Fields Community, Heritage Trails Community, Heritage Trails Holdings.</td><td>Utah business registry</td></tr>
+<tr><td>Oct. 13, 2026</td><td>Planning Commission sends the County Commission a negative recommendation on the Riverbend Farms rezone (ZMA2026-10; applicant Nilson Land Holdings, LLC, representative Lacy Richards). Staff wrote that a primary reason was uncertainty about the county's right-of-way on 3600 West.</td><td><a href="https://www.utah.gov/pmn/files/1512087.pdf#page=42">Ewert memo, Nov. 4, 2026 (page 42)</a></td></tr>
+<tr><td>Oct. 19, 2026</td><td>At a County Commission work session, the applicant presents information that the county may own more 3600 West right-of-way. Commissioners send the rezone back to the Planning Commission.</td><td><a href="https://www.utah.gov/pmn/files/1512087.pdf#page=42">Ewert memo, Nov. 4, 2026 (page 42)</a></td></tr>
+<tr><td>Nov. 10, 2026</td><td>Planning Commission forwards a positive recommendation on Riverbend. The final terms list 19.5 acres plus $22,500 for parks, and price caps on 60% of the new homes.</td><td><a href="https://www.webercountyutah.gov/commission/documents/uploads/11-20-26%20--%20(WEXH)%20Riverbend%20Rezone%20--%20Memo%20to%20CC.pdf">county memo, Nov. 20, 2026</a></td></tr>
+<tr><td>Apr. 14, 2026</td><td>Lacy Richards presents Nilson's proposal for the 283-acre McFarland property.</td><td><a href="https://www3.webercountyutah.gov/planning/documents/uploads/04-14-26%20minutes_Approved.pdf">Planning Commission minutes</a></td></tr>
+<tr><td>July 21, 2026</td><td>Nilson Foundation formed. President Jed Nilson; treasurer, registered agent and incorporator Mike Ostermiller.</td><td><a href="https://weber-county-hive.github.io/Transparency/nilson-foundation.html">Hive case file</a></td></tr>
+<tr><td>Sept. 23, 2026</td><td>Westbridge Holdings, Westbridge Investment and Nilson Master Plan formed, all managed by Nordic Management.</td><td>Utah business registry</td></tr>
+<tr><td>Dec. 10, 2026</td><td>Planning Commission hearing on about 417 acres for Westbridge Meadows (McFarland: Nilson Land Holdings, agent Mark Staples).</td><td><a href="https://weber-county-hive.github.io/Transparency/westbridge-meadows.html">Westbridge case file</a></td></tr>
+</table>
+
+<h2 id="parks">The park history</h2>
+<p>Parks run through this story in three ways: who sits on the county's parks money board, how the "per home" park donation grew, and the park terms in each Nilson development.</p>
+<h3>RAMP: the county's parks and arts tax board</h3>
+<ul class="card-list">
+<li>RAMP is a 0.1% county sales tax for recreation, arts, museums and parks. Voters renewed it in November 2024 (<a href="https://www.utah.gov/pmn/sitemap/notice/938349.html">county notice</a>).</li>
+<li>Oct. 2020: Lacy Richards appointed to the RAMP Advisory Board and reappointed to its Arts and Museums Committee (<a href="https://www.webercountyutah.gov/commission/documents/uploads/H1RAMP%20Appointments%202020.docx">resolution</a>).</li>
+<li>Oct. 2023: Lacy Richards made chair of the Advisory Board (<a href="https://www.webercountyutah.gov/commission/documents/uploads/G1%20RAMP%20Appointments%202023%20resolution.docx">resolution</a>).</li>
+<li>By April 2026, Nilson Homes listed her as its Director of Land Entitlement &amp; Government Relations, four years on the job.</li>
+<li>Sept. 24, 2024: Alexis Jackson, Sharon Bolos's daughter, appointed to RAMP's Recreation &amp; Parks Committee (<a href="https://webercountyutah.gov/commission/documents/uploads/H1%20%20RAMP%20Appointments%202025%20resolution.pdf">resolution</a>).</li>
+<li>RAMP money and park districts: RAMP grants pay for parks run by the same park districts that receive developer park land. In 2024, RAMP awarded the Taylor West Weber Parks District $222,822.50 for Heritage Park Phase 1, North Pavilion (<a href="https://www.webercountyutah.gov/County_Commission/ramp/2024/final-funding-wacog-commission-2024.pdf">2024 RAMP awards</a>), and awarded West Warren Park Service Area No. 6 $50,000 for pickleball and basketball courts in 2022 (<a href="https://www.webercountyutah.gov/County_Commission/ramp/2022/2022%20RAMP%20Majors,%20R&amp;P,%20A&amp;M%20Awards%20list.pdf">2022 RAMP awards</a>). The $7,500-per-home donations are separate from RAMP; they go to the county or a park district under each development agreement.</li>
+</ul>
+<h3>How the "per home" park donation grew</h3>
+<table>
+<tr><th>When</th><th>What the record shows</th></tr>
+<tr><td>Earlier agreements</td><td>A county reviewer said the donation was $2,000 when one agreement was drafted: "South of the tracks was $2000 and North of the tracks was $2500" (<a href="https://webercountyutah.gov/planning/documents/uploads/2024%20AR%20%20June%2026%20Adm%20Review%20Minutes.pdf">June 26, 2024 minutes</a>).</td></tr>
+<tr><td>Jan. 12, 2021</td><td>Western Weber Planning Commission approves the Winston Park conditional use permit, 7-0. Applicant Wade Rumsey. Commissioner Bruce Nilson votes; no disclosures (<a href="https://www.webercountyutah.gov/planning/documents/uploads/2021-WWPC_Jan_12-%20Final.pdf">minutes</a>).</td></tr>
+<tr><td>June 2024</td><td>Winston Park rezone talks: the park donation goes from $5,000 to $7,500 a lot (<a href="https://cpo.soar.com/articles/1529795/Utah/Winston-Park-Development-Faces-Controversial-Rezone-Proposal">meeting summary</a>).</td></tr>
+<tr><td>Aug. 20, 2024</td><td>Commission approves the Winston Park development agreement, with a $7,500-per-lot park donation, 2-1 (Froerer moved, Bolos seconded; Harvey no), then the rezone ordinance 3-0 (Bolos moved, Froerer seconded) (<a href="https://webercountyutah.gov/commission/documents/minutes/min_08202024.pdf">minutes</a>). The agreement's developer is Ogden 3, L.L.C. Real-estate listings call Winston Park a Nilson Homes community (<a href="https://www.webercountyutah.gov/commission/documents/uploads/10-31-24%20-%20CC%20Memo%20WEXHIBITS%20-%20Winston%20Park%20DA%20Reconsideration.pdf">county memo and agreement</a>; <a href="https://www.zillow.com/community/winston-park/32201694_plid/">listing</a>).</td></tr>
+<tr><td>Nov. 5, 2024</td><td>Commission reconsiders the Winston Park Phase 2 development agreement (developer Ogden 3, L.L.C.) and approves it 3-0, Bolos moved, Froerer seconded; Harvey aye (<a href="https://webercountyutah.gov/commission/documents/minutes/min_11052024.pdf">minutes</a>; <a href="https://www.webercountyutah.gov/commission/documents/uploads/10-31-24%20-%20CC%20Memo%20WEXHIBITS%20-%20Winston%20Park%20DA%20Reconsideration.pdf">county memo</a>).</td></tr>
+<tr><td>2024–2026</td><td>$7,500 a lot becomes standard in West Weber rezones (Bitton Estates, Halcyon, Meibos and others). On Nov. 2, 2026, county staff called it "a donation to Weber County." See <a href="https://weber-county-hive.github.io/PIDS-Utah/west-weber-7500-black-pine.html">$7,500 a Home</a>.</td></tr>
+</table>
+<h3 id="pids">PIDs, CRAs and fees</h3>
+<ul class="card-list">
+<li><strong>No PID or CRA found on these Nilson projects:</strong> JDC Ranch, Riverbend, Wagstaff, Winston Park and Bitton/Herrick, in the records read so far.</li>
+<li><strong>Westbridge and the Inland Port:</strong> Nilson is adding the 283-acre McFarland land to Westbridge Meadows in West Weber, where the Utah Inland Port's West Weber project area collects tax increment (created May 20, 2024; amended June 25, 2026; <a href="https://www.webercountyutah.gov/news/post.php?id=151">county page</a>). At the Oct. 6, 2026 planning work session, John Price said Westbridge-area infrastructure would use "an Infrastructure Financing District (IFD) covered by the Inland Port's PID," which he said would reduce impact fees (<a href="https://www.utah.gov/pmn/files/1512087.pdf">Nov. 10 packet</a>, Oct. 6 minutes).</li>
+<li><strong>A new Inland Port PID:</strong> at the same meeting, county Economic Development Director Stephanie Russell said the Inland Port plans a PID to fund roads, a railroad bridge, sewer lines, a treatment plant and gas and water lines over 5–10 years, "expected to positively impact housing developments." A Utah Inland Port Authority board agenda lists the first presentation of a "West Weber Public Infrastructure District" (<a href="https://www.utah.gov/pmn/files/1494897.pdf">agenda</a>).</li>
+<li><strong>Fees in the Riverbend agreement:</strong> 3600 West road work may earn "lawful impact fee credits." If the county asks for larger storm drains, it will pay the developer back through reimbursement, payback agreements or impact fee credits (Section 8.7.4.2). The $22,500 is called a voluntary donation, "not a fee or exaction" (Section 8.8.1; <a href="https://www.webercountyutah.gov/commission/documents/uploads/11-20-26%20--%20(WEXH)%20Riverbend%20Rezone%20--%20Memo%20to%20CC.pdf">Nov. 20 agreement</a>).</li>
+<li><strong>Not the same "Nordic":</strong> the Nordic Village PIDs and CRA (created Nov. 20, 2024 and Dec. 17, 2024) are for the Nordic Valley ski resort project. They are not connected in the records to Nordic Management LLC, the company that manages the Nilson land companies.</li>
+</ul>
+<h3 id="charts">Riverbend and the park money, in charts</h3>
+<div class="hc" role="img" aria-label="Riverbend park money figures in the record"><h4>Riverbend park money: the figures in the record</h4><p class="hc-sub">Dollars. Each bar is one number from county records. Striped = Hive math. Light bars = estimate ranges, low to high.</p><div class="hc-row" title="Cash in the final agreement (Nov. 20, 2026): $22,500"><div class="hc-lab">Cash in the final agreement (Nov. 20, 2026)</div><div class="hc-track"><div class="hc-bar " style="width:2.2%"></div><span class="hc-val" style="left:2.2%">$22,500</span></div></div><div class="hc-row" title="49 new lots × $7,500, the West Weber rate (Hive math): $367,500"><div class="hc-lab">49 new lots × $7,500, the West Weber rate (Hive math)</div><div class="hc-track"><div class="hc-bar hm" style="width:36.8%"></div><span class="hc-val" style="left:36.8%">$367,500</span></div></div><div class="hc-row" title="Cash Nilson offered Nov. 10, tied to dropping Bitton/Herrick: $400,000"><div class="hc-lab">Cash Nilson offered Nov. 10, tied to dropping Bitton/Herrick</div><div class="hc-track"><div class="hc-bar " style="width:40.0%"></div><span class="hc-val" style="left:40.0%">$400,000</span></div></div><div class="hc-row" title="Bitton/Herrick park obligation, 90 lots × $7,500: $675,000"><div class="hc-lab">Bitton/Herrick park obligation, 90 lots × $7,500</div><div class="hc-track"><div class="hc-bar " style="width:67.5%"></div><span class="hc-val" style="left:67.5%">$675,000</span></div></div><div class="hc-row" title="Riverbank repair, park district estimate: $300k–$400k"><div class="hc-lab">Riverbank repair, park district estimate</div><div class="hc-track"><div class="hc-bar rng" style="left:30.0%;width:10.0%"></div><span class="hc-val" style="left:40.0%">$300k–$400k</span></div></div><div class="hc-row" title="Riverbank repair, County Engineer estimate: $500k–$700k"><div class="hc-lab">Riverbank repair, County Engineer estimate</div><div class="hc-track"><div class="hc-bar rng" style="left:50.0%;width:20.0%"></div><span class="hc-val" style="left:70.0%">$500k–$700k</span></div></div><p class="hc-note">Sources: <a href="https://www.utah.gov/pmn/files/1512087.pdf">Nov. 10 packet</a> (staff report and Oct. 6 minutes); <a href="https://www.webercountyutah.gov/commission/documents/uploads/11-20-26%20--%20(WEXH)%20Riverbend%20Rezone%20--%20Memo%20to%20CC.pdf">Nov. 20 agreement</a>. The final agreement also gives about 19.5 acres of land, which has no agreed dollar value (chart below).</p></div><div class="hc" role="img" aria-label="Two per-acre land values in the record"><h4>What the 19.5 acres are worth: two numbers in the record</h4><p class="hc-sub">Dollars per acre. No appraisal has been done.</p><div class="hc-row" title="Nilson's estimate (recent sales): $60,000"><div class="hc-lab">Nilson's estimate (recent sales)</div><div class="hc-track"><div class="hc-bar " style="width:75.0%"></div><span class="hc-val" style="left:75.0%">$60,000</span></div></div><div class="hc-row" title="Staff comparison: Taylor Landing farmland that can't be built on: under $30,000"><div class="hc-lab">Staff comparison: Taylor Landing farmland that can't be built on</div><div class="hc-track"><div class="hc-bar " style="width:37.5%"></div><span class="hc-val" style="left:37.5%">under $30,000</span></div></div><p class="hc-note">Source: <a href="https://www.utah.gov/pmn/files/1512087.pdf">Nov. 10 packet</a>, staff report, "Parkland Valuation and Bitton/Herrick Contribution."</p></div><div class="hc" role="img" aria-label="County Commission votes on Nilson items with counts in the minutes"><h4>County Commission votes on Nilson items, where a vote count is in the record</h4><p class="hc-key">Bar length = votes out of 3.<span style="background:var(--leaf)"></span>Yes<span style="background:var(--ink-dimmer)"></span>No</p><div class="hc-row" title="JDC Ranch agreement, Dec. 2022 (Jenkins no; Standard-Examiner): 2 yes, 1 no"><div class="hc-lab">JDC Ranch agreement, Dec. 2022 (Jenkins no; Standard-Examiner)</div><div class="hc-track"><div class="hc-bar" style="width:66.7%;border-radius:0"></div><div class="hc-bar no" style="left:calc(66.7% + 2px);width:calc(33.3% - 2px)"></div><span class="hc-val" style="left:0;color:#fff">2 yes · 1 no</span></div></div><div class="hc-row" title="Land drain agreement and Orchards at JDC Ranch, Feb. 6, 2024: 3 yes, 0 no"><div class="hc-lab">Land drain agreement and Orchards at JDC Ranch, Feb. 6, 2024</div><div class="hc-track"><div class="hc-bar" style="width:100.0%;border-radius:0"></div><span class="hc-val" style="left:0;color:#fff">3 yes</span></div></div><div class="hc-row" title="Winston Park agreement, Aug. 20, 2024 (Harvey no): 2 yes, 1 no"><div class="hc-lab">Winston Park agreement, Aug. 20, 2024 (Harvey no)</div><div class="hc-track"><div class="hc-bar" style="width:66.7%;border-radius:0"></div><div class="hc-bar no" style="left:calc(66.7% + 2px);width:calc(33.3% - 2px)"></div><span class="hc-val" style="left:0;color:#fff">2 yes · 1 no</span></div></div><div class="hc-row" title="Winston Park rezone, Aug. 20, 2024: 3 yes, 0 no"><div class="hc-lab">Winston Park rezone, Aug. 20, 2024</div><div class="hc-track"><div class="hc-bar" style="width:100.0%;border-radius:0"></div><span class="hc-val" style="left:0;color:#fff">3 yes</span></div></div><div class="hc-row" title="Winston Park agreement, reconsidered, Nov. 5, 2024: 3 yes, 0 no"><div class="hc-lab">Winston Park agreement, reconsidered, Nov. 5, 2024</div><div class="hc-track"><div class="hc-bar" style="width:100.0%;border-radius:0"></div><span class="hc-val" style="left:0;color:#fff">3 yes</span></div></div><div class="hc-row" title="Plain City annexation, Sept. 30, 2025: 3 yes, 0 no"><div class="hc-lab">Plain City annexation, Sept. 30, 2025</div><div class="hc-track"><div class="hc-bar" style="width:100.0%;border-radius:0"></div><span class="hc-val" style="left:0;color:#fff">3 yes</span></div></div><p class="hc-note">Not shown: votes where the count isn't in the record we have, and consent items. No final denial of a Nilson item has been found so far. Sources are in the votes table.</p></div><div class="hc" role="img" aria-label="RAMP grants to West Weber park districts"><h4>RAMP sales-tax grants to West Weber park districts</h4><p class="hc-sub">Dollars, from the county's award lists, 2020–2024.</p><div class="hc-row" title="Taylor West Weber Parks District, Heritage Park pavilion, 2024: $222,822.50"><div class="hc-lab">Taylor West Weber Parks District, Heritage Park pavilion, 2024</div><div class="hc-track"><div class="hc-bar " style="width:89.1%"></div><span class="hc-val" style="left:89.1%">$222,822.50</span></div></div><div class="hc-row" title="West Warren Park Service Area No. 6, courts, 2022: $50,000"><div class="hc-lab">West Warren Park Service Area No. 6, courts, 2022</div><div class="hc-track"><div class="hc-bar " style="width:20.0%"></div><span class="hc-val" style="left:20.0%">$50,000</span></div></div><div class="hc-row" title="West Warren, drinking fountains, 2023: $12,000"><div class="hc-lab">West Warren, drinking fountains, 2023</div><div class="hc-track"><div class="hc-bar " style="width:4.8%"></div><span class="hc-val" style="left:4.8%">$12,000</span></div></div><div class="hc-row" title="West Warren, playground spring-riders, 2023 (EZ grant): $700"><div class="hc-lab">West Warren, playground spring-riders, 2023 (EZ grant)</div><div class="hc-track"><div class="hc-bar " style="width:0.3%"></div><span class="hc-val" style="left:0.3%">$700</span></div></div><p class="hc-note">Source: <a href="https://www.webercountyutah.gov/County_Commission/ramp/awards.php">RAMP award lists</a>. Lacy Richards has sat on the RAMP Advisory Board since 2020.</p></div>
+<h3 id="riverbend-who">Riverbend: who gets what, and who could pay</h3>
+<p>All figures are from county records unless marked "Hive math." The final agreement was not yet signed as of Nov. 20, 2026.</p>
+<table>
+<tr><th>Who</th><th>What the record shows</th><th>Source</th></tr>
+<tr><td>Nilson Land Holdings, LLC (developer)</td><td>Rezone to R1-15 with up to 72 homes in Phases 3 and 4. On Oct. 6, 2026, Lacy Richards asked to drop the $7,500-per-lot donation, saying the donated open space more than made up for it. Final park terms: about 19.5 acres of land plus $22,500 cash. The park land "shall not be required to be developed as an improved park" (Section 8.8.3).</td><td><a href="https://www.webercountyutah.gov/commission/documents/uploads/11-20-26%20--%20(WEXH)%20Riverbend%20Rezone%20--%20Memo%20to%20CC.pdf">county memo and agreement, Nov. 20, 2026</a>; <a href="https://www.utah.gov/pmn/files/1512087.pdf">Planning Commission packet, Nov. 10, 2026</a> (Oct. 6 minutes)</td></tr>
+<tr><td>The $7,500 comparison</td><td>At the West Weber rate of $7,500 a lot, the 49 new lots Nilson proposed on Oct. 6 would come to $367,500 (Hive math: 49 × $7,500).</td><td><a href="https://www.utah.gov/pmn/files/1512087.pdf">Planning Commission packet, Nov. 10, 2026</a></td></tr>
+<tr><td>Where the park is, and who started Riverbend</td><td>The park land runs along the Weber River at Riverbend Farms, about 775 South 3500 West to 900 South 3600 West. The agreement names parcels 15-874-0029 and part of 15-823-0055 (given with the first plat) and 15-043-0096 and 15-043-0097 (given with the second plat). Riverbend began as a cluster subdivision: the applicant for Phase 1 (48 lots) was Ed Grampp, and the irrigation agreement on file was with Riverbend Holdings, LLC. The county parcel search returned no results on Dec. 6, 2026, so current and past owners of these parcels are not yet confirmed.</td><td><a href="https://www.webercountyutah.gov/commission/documents/uploads/11-20-26%20--%20(WEXH)%20Riverbend%20Rezone%20--%20Memo%20to%20CC.pdf">county agreement, Nov. 20, 2026</a>; <a href="https://www.webercountyutah.gov/commission/documents/uploads/G9%20%20Riverbend%20Cluster.docx">county staff report, Apr. 5, 2022</a></td></tr>
+<tr><td>The park land</td><td>County staff wrote that the land is partly in the Weber River corridor and floodplain, and that much of it was already protected by agricultural open-space commitments or conservation easements, so "its principal new benefit is the change in public ownership." Nilson valued it at $60,000 an acre; staff pointed to a comparison under $30,000 an acre and said it was not setting an appraised value.</td><td><a href="https://www.utah.gov/pmn/files/1512087.pdf">Planning Commission packet, Nov. 10, 2026</a> (staff report)</td></tr>
+<tr><td>The riverbank</td><td>The County Engineer estimated $500,000 to $700,000 to repair undermined riprap and recommended the developer pay. The Nov. 10 draft agreement required a developer-paid riverbank plan (Section 8.8.3.5). The Nov. 20 commission version has no riverbank section; Section 8.8.3 ends with the no-improvements clause (read on the rendered pages, 17–18).</td><td><a href="https://www.utah.gov/pmn/files/1512087.pdf">Planning Commission packet, Nov. 10, 2026</a>; <a href="https://www.webercountyutah.gov/commission/documents/uploads/11-20-26%20--%20(WEXH)%20Riverbend%20Rezone%20--%20Memo%20to%20CC.pdf">county memo and agreement, Nov. 20, 2026</a></td></tr>
+<tr><td>Taylor West Weber Park District (may receive the land)</td><td>Its representative said much of the land is floodplain and estimated $300,000–$400,000 for riverbank work. The district has received RAMP sales-tax grants before ($222,822.50 in 2024).</td><td><a href="https://www.utah.gov/pmn/files/1512087.pdf">Planning Commission packet, Nov. 10, 2026</a> (Oct. 6 minutes); <a href="https://www.webercountyutah.gov/County_Commission/ramp/2024/final-funding-wacog-commission-2024.pdf">2024 RAMP awards</a></td></tr>
+<tr><td>Bitton/Herrick obligation</td><td>Nilson asked to be released from the Bitton/Herrick $7,500-per-lot donation ($675,000 for 90 lots) in exchange for the land plus $400,000. Staff recommended keeping it separate. The Nov. 20 agreement does not mention Bitton/Herrick.</td><td><a href="https://www.utah.gov/pmn/files/1512087.pdf">Planning Commission packet, Nov. 10, 2026</a>; <a href="https://www.webercountyutah.gov/commission/documents/uploads/11-20-26%20--%20(WEXH)%20Riverbend%20Rezone%20--%20Memo%20to%20CC.pdf">county memo and agreement, Nov. 20, 2026</a></td></tr>
+<tr><td>Home buyers</td><td>60% of the new Phase 3 and 4 homes carry an owner-occupancy deed restriction and a price cap.</td><td><a href="https://www.webercountyutah.gov/commission/documents/uploads/11-20-26%20--%20(WEXH)%20Riverbend%20Rezone%20--%20Memo%20to%20CC.pdf">county memo and agreement, Nov. 20, 2026</a></td></tr>
+<tr><td>Existing Riverbend owners</td><td>Phases 1 and 2 are rezoned to R1-15 so existing lots don't become nonconforming. The county-held agricultural conservation easement is released.</td><td><a href="https://www.utah.gov/pmn/files/1512087.pdf">Planning Commission packet, Nov. 10, 2026</a></td></tr>
+</table>
+<h3>Park terms in Nilson developments</h3>
+<ul class="card-list">
+<li><strong>JDC Ranch:</strong> some 45 of 242 acres planned as public open space with parks and trails (<a href="https://www.standard.net/news/local/2022/dec/13/nilson-homes-pursuing-725-home-development-in-northern-weber-county/">Standard-Examiner</a>). The 2024 staff report asks for a restroom and 25 parking spaces at the Christensen Park (<a href="https://webercountyutah.gov/commission/documents/uploads/I2%20JDC%20Ranch%20ZMA%202024-07%20sr_CC.pdf">staff report</a>).</li>
+<li><strong>Westbridge Meadows:</strong> 1 acre of park per 34 lots, with an option for a park of up to 190 acres. Buyers agree ahead of time not to protest new service taxes (<a href="https://weber-county-hive.github.io/Transparency/westbridge-meadows.html">Westbridge case file</a>).</li>
+<li><strong>Riverbend Farms</strong> lists trails and a greenbelt (<a href="https://www.zillow.com/community/riverbend-farms/30236912_plid">listing</a>).</li>
+</ul>
+<h3>Who sits on the boards that serve this growth</h3>
+<ul class="card-list">
+<li><strong>Little Mountain Service Area</strong> (sewer for the West Weber corridor): Commissioner Gage Froerer, builder Pat Burns and West Warren Park District chair Joe Giordano are on its board (<a href="https://webercountyutah.gov/commission/documents/uploads/LMSA%20Resolution%20-%20Midterm%20Vacancy%20October%202024.docx">Oct. 2024 resolution</a>; <a href="https://weber-county-hive.github.io/PIDS-Utah/west-weber-7500-black-pine.html">$7,500 a Home</a>).</li>
+<li><strong>Central Weber Sewer:</strong> Froerer appointed trustee, 2023 (<a href="https://www.webercountyutah.gov/commission/documents/uploads/G3%20%20Central%20Weber%20Sewer%20Improvement%20District%20-%2001-2023.docx">resolution</a>).</li>
+<li><strong>Taylor West Weber Water</strong> (drinking water for Bitton Estates and other West Weber projects): R. Bren Edwards, Andrew Favero, Blair Hancock, Camie Jo Clontz, Brody Heslop (<a href="https://www.utah.gov/pmn/sitemap/publicbody/3732.html">state notice page</a>). The same names appear on the county Planning Commission (Favero, Edwards, Clontz). <span class="tag chk">Being checked</span> that they are the same people.</li>
+</ul>
+
+<h2 id="gibson">Where this tree meets the Gibson tree</h2>
+<p>Two of the families in Political Pedigrees connect through marriage and through the same public boards.</p>
+<ul class="card-list">
+<li><strong>Sharon Bolos and Ann Arrington:</strong> Ann Arrington, a Pleasant View councilmember, is Sharon Bolos's sister-in-law (Hive research, May 2026). At the May 10, 2022 council meeting, the minutes record her declaring, "my brother is the VP of Construction of Nilson Homes" (<a href="https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_3898810/File/city%20council/city%20council%202/cc/cc-2022-May%2010.pdf">minutes</a>).</li>
+<li><strong>Steve Gibson and Jon Beesley:</strong> Pleasant View Mayor Steve Gibson is married to Dana Beesley Gibson, Jon Beesley's sister, which makes him Jon Beesley's brother-in-law. Steve Gibson is also Kerry Gibson's cousin. The records are on the <a href="gibson-family.html">Gibson Family page</a>.</li>
+<li><strong>The same city council:</strong> Mayor Steve Gibson and councilmember Ann Arrington both serve on the Pleasant View City Council in 2026 (<a href="https://www.utah.gov/pmn/files/1403223.pdf">Pleasant View minutes, Jan. 13, 2026</a>).</li>
+<li><strong>The same County Commission:</strong> Commissioner Jim Harvey served on the Weber County Commission with Kerry Gibson; the Nov. 21, 2017 minutes list the commissioners as James Ebert, Kerry W. Gibson and Jim Harvey (<a href="https://webercountyutah.gov/commission/documents/minutes/min_11212017.pdf">minutes</a>). Harvey has voted on the Nilson items in this file, including the Winston Park agreement (no on Aug. 20, 2024; yes when it was reconsidered Nov. 5, 2024) and the 2025 Plain City annexation (yes).</li>
+<li><strong>The same County Commission seat:</strong> Jon Beesley, the former Plain City mayor, won the 2026 Seat B primary over Commissioner Sharon Bolos and takes the seat in January (see the <a href="gibson-family.html">Gibson Family page</a>).</li>
+<li><strong>The same PAC:</strong> Utah Forward PAC, with Katrina Gibson (Kerry Gibson's wife) as registered agent, received $20,000 from Nilson &amp; Company Inc on May 18, 2022 and gave $2,500 to the Sharon Bolos campaign on Feb. 17, 2026.</li>
+<li><strong>The old Gibson farm:</strong> At the Oct. 6, 2026 planning work session, the minutes record "Applicant Lacy Richards" presenting the Bennet Addition, which would add newly bought parcels to the Bennet development on the former Gibson farm. The staff report names the applicant as Bennet LLC, which BlackPine manages; a Gibson family property was deeded to Bennet LLC on Jan. 8, 2026 (<a href="https://www.utah.gov/pmn/files/1512087.pdf">Nov. 10 packet</a>; <a href="https://weber-county-hive.github.io/PIDS-Utah/west-weber-7500-black-pine.html">$7,500 a Home case file</a>). The records do not say what Nilson's role in Bennet is. That deeded property is the Gibson home at 5454 W. 1150 S. (parcel 153260001): a special warranty deed to Bennet LLC, Entry #3400311, recorded Jan. 8, 2026, the same day Katrina Gibson filed for office (Weber County Recorder; Hive deed research, June 2026). The Oct. 6 minutes record that the Bennet Addition included "another approximately 5 acres at 5454 West 1150 South." State records list the same address for several of Kerry Gibson's companies and for his Northern Utah Leadership PAC.</li>
+<li><strong>Plain City:</strong> Plain City paid Kerry Gibson's lobbying firm $42,000, signed off by then-Mayor Beesley on May 15, 2025 (see the <a href="gibson-family.html">Gibson Family page</a>). The Sept. 30, 2025 annexation into Plain City includes 18 JDC Community LLC parcels, a Nordic-managed company.</li>
+</ul>
+
+<h2 id="votes">Nilson items and how officials voted</h2>
+<table>
+<tr><th>Date</th><th>Body</th><th>Item</th><th>Vote / disclosure</th></tr>
+<tr><td>2015–2018</td><td>West Haven City Council (Mayor Bolos)</td><td>11+ Nilson Homes / Mark Staples items</td><td>No disclosure found (Hive research)</td></tr>
+<tr><td>Aug. 1, 2023</td><td>County Commission</td><td>Nilson item</td><td>No disclosure in minutes (Hive research)</td></tr>
+<tr><td>Feb. 6, 2024</td><td>County Commission</td><td>Land drain agreement; Orchards at JDC Ranch Ph. 2–3</td><td>Froerer moved, Bolos seconded, 3-0; no disclosure</td></tr>
+<tr><td>Aug. 20, 2024</td><td>County Commission</td><td>Winston Park development agreement ($7,500/lot); rezone ordinance</td><td>Agreement 2-1 (Froerer moved, Bolos seconded; Harvey no). Rezone 3-0 (Bolos moved, Froerer seconded) (<a href="https://webercountyutah.gov/commission/documents/minutes/min_08202024.pdf">minutes</a>)</td></tr>
+<tr><td>Nov. 5, 2024</td><td>County Commission</td><td>Winston Park development agreement, reconsidered</td><td>3-0 (Bolos moved, Froerer seconded) (<a href="https://webercountyutah.gov/commission/documents/minutes/min_11052024.pdf">minutes</a>)</td></tr>
+<tr><td>Aug. 5, 2025</td><td>County Commission</td><td>Nilson item</td><td>No disclosure in minutes (Hive research)</td></tr>
+<tr><td>Aug. 12, 2025</td><td>County Commission</td><td>Contract: Nilson road crossings over drains, JDC</td><td>Consent item (<a href="https://www.utah.gov/pmn/files/1372631.pdf">minutes</a>)</td></tr>
+<tr><td>Sept. 30, 2025</td><td>County Commission</td><td>Plain City annexation (JDC Community LLC, Nilson parcels)</td><td>Bolos, Froerer, Harvey aye</td></tr>
+<tr><td>Feb. 3, 2026</td><td>County Commission (Chair Froerer)</td><td>Bureau easement with Nilson Homes</td><td>Consent item (<a href="https://www.webercountyutah.gov/commission/documents/uploads/G5%20%20%20min0203%202026.pdf">minutes</a>)</td></tr>
+</table>
+
+<h2 id="money">Money</h2>
+<ul class="card-list">
+<li><strong>Nilson &amp; Company Inc → Utah Forward PAC:</strong> $20,000, May 18, 2022 (<a href="https://disclosures.utah.gov/Search/AdvancedSearch">State campaign finance database, 2022 contributions</a>). Utah Forward PAC lists Laura Warburton (manager), Katrina Gibson (registered agent) and Chris Roybal among its officers.</li>
+<li><strong>Utah Forward PAC → Bolos and Froerer:</strong> PAC money to both commissioners' campaigns; $2,500 to the Sharon Bolos campaign on Feb. 17, 2026.</li>
+<li><strong>Froerer → Bolos:</strong> $5,000, March 26, 2026.</li>
+<li><strong>Northern Wasatch Association of Realtors → Bolos:</strong> $5,050 in-kind. Mike Ostermiller is the association's CEO.</li>
+<li><strong>2026 state giving:</strong> Nilson Homes to the House Speaker Leadership PAC $5,000 (June 22) and to Gov. Spencer Cox $5,208.65 (Sept. 28); Nilson &amp; Company to Derek Brown $3,000 (Sept. 10). A donor listed as "Jed Mark Nilson" of South Weber gave the Utah Association of Realtors PAC $5,210 (May 1) and $100 (July 21).</li>
+<li>All from <a href="https://disclosures.utah.gov/">state</a> and <a href="https://disclosures.utah.gov/Municipal">county</a> campaign finance filings, as pulled by the Hive in 2026.</li>
+</ul>
+
+<h2 id="companies">The companies</h2>
+<p>Nordic Management LLC is listed as manager of 52 companies in the state registry. The full company-and-land tree, with each company's formation date, the date Nordic became its manager, and the land it holds, is on the companion page in Follow the Deed (coming next). Companies read so far:</p>
+<table>
+<tr><th>Wave</th><th>Companies</th></tr>
+<tr><td>Older companies; Nordic listed as manager Mar. 10 or 13, 2025</td><td>Bannock 2 Community · Bluff View Community · Brigham Crossing Community (dissolved) · Brigham Land Holdings · Budge Farms Community · Cinepoint Holdings · Covieo Land Holdings (dissolved) · Diamond E Community · Green Farm 2 Community (member: Nilson Land Development) · Hidden Valley Meadows 2 Community · JDC Community · JDC Ranch Holdings · Legend Pointe · Major's Legacy 2 Community · Nilson Land Development (member Jed Nilson) · Nilson Land Holdings (member Jed Nilson)</td></tr>
+<tr><td>Formed Mar. 9, 2026</td><td>1740 Dev · 1740 FP · Bitton Estates Community · Harrisville Fields Community · Heritage Trails Community · Heritage Trails Holdings</td></tr>
+<tr><td>Formed Sept. 23, 2026</td><td>Westbridge Holdings · Westbridge Investment · Nilson Master Plan</td></tr>
+</table>
+<p class="legend">Every one lists the registered agent Fabian &amp; Clendenin, 95 S State St, Suite 2300, Salt Lake City. "1740" matches Nilson's office at 1740 Combe Rd.</p>
+
+<div class="box" style="border-left:5px solid #d9a441"><strong>Every person and company on this page has a card in the Hive Encyclopedia.</strong> Each card lists who they are connected to, how, and the record behind each tie. <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html">Open the Hive Encyclopedia →</a></div>
+<h2 id="cards">Who's who</h2>
+<div class="cards">
+  <div class="card"><h3>Sharon Arrington Bolos</h3><p class="enc-link" style="margin:2px 0 6px;font:600 15px Inter,sans-serif"><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#sharon-bolos">Encyclopedia card →</a></p><p><span class="tag ok">Confirmed</span></p><ul class="card-list"><li>Weber County commissioner; former mayor of West Haven.</li><li>Sister of Bryan and Jeffrey Arrington; mother of Alexis Jackson; married to Gus Bolos.</li><li>Told the Hive her brother was employed at Nilson in 2015 and that they never interacted professionally.</li><li>Votes on Nilson items are in the table above.</li></ul></div>
+  <div class="card"><h3>Bryan Arrington</h3><p class="enc-link" style="margin:2px 0 6px;font:600 15px Inter,sans-serif"><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#bryan-arrington">Encyclopedia card →</a></p><p><span class="tag ok">Confirmed</span></p><ul class="card-list"><li>Sharon Bolos's brother.</li><li>At Nilson Homes since 2015. Professional profiles listed him as VP of Construction; Bolos says project manager.</li><li>Earlier business records listed him as manager of Nilson Land Holdings (Hive research, June 2026). Since March 13, 2025, the registry lists Nordic Management LLC and member Jed Nilson.</li></ul></div>
+  <div class="card"><h3>Jeffrey Arrington</h3><p class="enc-link" style="margin:2px 0 6px;font:600 15px Inter,sans-serif"><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#jeffrey-arrington">Encyclopedia card →</a></p><p><span class="tag ok">Confirmed</span></p><ul class="card-list"><li>Sharon Bolos's brother, per their mother Kathleen Grose Arrington's obituary.</li><li>Wrote in a public Facebook comment that Bryan "does still work there."</li></ul></div>
+  <div class="card"><h3>Dean and Jordan Arrington</h3><p><span class="tag ok">Confirmed</span></p><ul class="card-list"><li>Sharon Bolos's nephews.</li><li>Dean: Assistant Construction Manager at Nilson Homes, Jan. 2021–Dec. 2023.</li><li>Jordan: part-time at Nilson Homes.</li></ul></div>
+  <div class="card"><h3>Alexis Jackson</h3><p><span class="tag ok">Confirmed</span></p><ul class="card-list"><li>Sharon Bolos's daughter.</li><li>Roy City Council.</li><li>RAMP Recreation &amp; Parks Committee, Oct. 1, 2024–Sept. 30, 2027 (<a href="https://webercountyutah.gov/commission/documents/uploads/H1%20%20RAMP%20Appointments%202025%20resolution.pdf">resolution</a>).</li></ul></div>
+  <div class="card"><h3>Gus Bolos · David Bolos · Ann Arrington</h3><p class="enc-link" style="margin:2px 0 6px;font:600 15px Inter,sans-serif"><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#ann-arrington">Ann Arrington's Encyclopedia card →</a></p><p><span class="tag ok">Confirmed</span></p><ul class="card-list"><li>Gus Bolos: Sharon's husband; officer of Precision Care PC since 2005.</li><li>David Bolos: Farr West mayor and chair of its Community Reinvestment Agency board (<a href="https://farrwestcity.net/community-reinvestment-agency.html">Farr West</a>). Gus's brother.</li><li>Ann Arrington: Pleasant View councilmember (<a href="https://www.utah.gov/pmn/files/1403223.pdf">minutes</a>). Sharon's sister-in-law. At the May 10, 2022 council meeting, the minutes record her declaring, "my brother is the VP of Construction of Nilson Homes" (<a href="https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_3898810/File/city%20council/city%20council%202/cc/cc-2022-May%2010.pdf">Pleasant View minutes, May 10, 2022</a>). Hive research (May 2026) found she discloses her tie to Bryan when Nilson items come up.</li></ul></div>
+  <div class="card"><h3>Jed Nilson</h3><p class="enc-link" style="margin:2px 0 6px;font:600 15px Inter,sans-serif"><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#jed-nilson">Encyclopedia card →</a></p><p><span class="tag ok">Confirmed</span></p><ul class="card-list"><li>CEO of Nilson Homes; took over the company from his father, who founded it (<a href="https://kutv.com/news/eye-on-your-money/utah-developer-builds-smaller-homes-with-smaller-price-tags">KUTV</a>).</li><li>Member of Nilson Land Holdings and Nilson Land Development (registry, Mar. 13, 2025).</li><li>President, Nilson Foundation (2026); director, Healing Collective Utah (2025).</li><li>A 2026 builder ranking lists a different CEO (<a href="https://www.builderonline.com/firms/nilson-homes_o">Builder</a>). <span class="tag chk">Being checked</span>.</li></ul></div>
+  <div class="card"><h3>Bruce Nilson</h3><p class="enc-link" style="margin:2px 0 6px;font:600 15px Inter,sans-serif"><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#bruce-nilson">Encyclopedia card →</a></p><p><strong>Reader question below</strong></p><ul class="card-list"><li>Listed as owner and president of Nilson Homes (<a href="https://mapquest.com/us/utah/nilson-homes-363019063">business listing</a>); applicant for a South Weber subdivision in 2018 (<a href="https://southwebercity.gov/wp-content/uploads/1-PC-2018-09-13-Packet.pdf">packet</a>).</li><li>A Bruce Nilson served on the Western Weber Planning Commission, 2020–2021. On Nov. 10, 2020 he said he lives near the Highland Bluff estates and does not feel he has a conflict (<a href="https://www.webercountyutah.gov/planning/documents/uploads/2020-WWPC_Nov_10_Final.pdf">minutes</a>). He was not on the roll for the Oct. 12, 2021 JDC Ranch vote.</li></ul></div>
+  <div class="card"><h3>Lacy Richards</h3><p class="enc-link" style="margin:2px 0 6px;font:600 15px Inter,sans-serif"><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#lacy-richards">Encyclopedia card →</a></p><p><span class="tag ok">Confirmed</span></p><ul class="card-list"><li>Nilson Homes Director of Land Entitlement &amp; Government Relations (four years as of April 2026).</li><li>Former West Haven councilmember.</li><li>RAMP Advisory Board since 2020; chair, 2023.</li><li>Presented Nilson's McFarland proposal (Apr. 14, 2026) and spoke for Nilson's adjacent parcel (<a href="https://www.utah.gov/pmn/files/1483653.pdf">Aug. 4, 2026</a>).</li></ul></div>
+  <div class="card"><h3>Mark Staples · Bryan Bayles</h3><p class="enc-link" style="margin:2px 0 6px;font:600 15px Inter,sans-serif"><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#mark-staples">Mark Staples's Encyclopedia card →</a></p><p><span class="tag ok">Confirmed</span></p><ul class="card-list"><li>Mark Staples: Nilson executive before the West Haven council, 2015–2018; agent for the McFarland rezone, 2026.</li><li>Bryan Bayles (1740 Combe Road): Nilson agent for JDC Ranch, 2021–2024 (<a href="https://www.utah.gov/pmn/files/1177603.pdf">minutes</a>).</li></ul></div>
+  <div class="card"><h3>Mike Ostermiller</h3><p class="enc-link" style="margin:2px 0 6px;font:600 15px Inter,sans-serif"><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#mike-ostermiller">Encyclopedia card →</a></p><p><span class="tag ok">Confirmed</span></p><ul class="card-list"><li>Nilson Foundation treasurer, registered agent and incorporator (2026); Healing Collective Utah treasurer (2025).</li><li>Registered lobbyist since 2012; clients include the Utah Association of REALTORS and the Northern Wasatch Association of Realtors, where he is CEO.</li><li>MIDA board member.</li></ul></div>
+  <div class="card"><h3>Nordic Management LLC</h3><p class="enc-link" style="margin:2px 0 6px;font:600 15px Inter,sans-serif"><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#nordic-management">Encyclopedia card →</a></p><p><span class="tag ok">Confirmed</span></p><ul class="card-list"><li>Formed Feb. 4, 2025 (entity 14541732-0160).</li><li>Manager: Nordic Management Trust, 95 S State St, Suite 2300, Salt Lake City, the office of its registered agent, Fabian &amp; Clendenin.</li><li>Organizer: Bryant W. Jensen.</li><li>Manager of 52 companies in the state registry.</li></ul></div>
+</div>
+
+<h2 id="where">Where it is</h2>
+<div id="map"></div>
+<p class="dates">Map points are approximate.</p>
+
+<h2 id="checked">Checked three ways</h2>
+<p>Before posting, every Hive file is checked three ways: the auditor's look at the numbers, the Hive's rubric (transparency, financial accountability and environmental impact, judged for the public as a whole), and a look at the laws that apply. This section reports what the records show. It does not reach legal conclusions.</p>
+
+<h3>1. The auditor's look</h3>
+<ul class="card-list">
+<li>Every dollar figure on this page traces to a county or state record, linked where it appears. Our own math is marked "Hive math" ($367,500 = 49 × $7,500; $675,000 = 90 × $7,500).</li>
+<li>Corrected before posting: Nilson &amp; Company Inc's $20,000 to Utah Forward PAC is dated May 18, 2022 in the state database. On Aug. 20, 2024, the Winston Park agreement passed 2-1 and the rezone passed 3-0; the agreement was reconsidered and approved 3-0 on Nov. 5, 2024.</li>
+<li>Not yet in hand: the Oct. 13, 2026 Planning Commission minutes (this page uses the county's Nov. 4 memo), the signed Riverbend ordinance and agreement, the owners of the four park parcels (the county parcel search returned nothing on Dec. 6), RAMP scoring and recusal records, and the Dec. 2022 JDC minutes.</li>
+</ul>
+
+<h3>2. The rubric</h3>
+<table>
+<tr><th>Test</th><th>Shown in the record</th><th>Not found in the record</th></tr>
+<tr><td>Transparency</td><td>Public hearings were noticed for Oct. 13 and Nov. 10, 2026. Staff reports laid out the land values, the riverbank cost and the Bitton/Herrick request in public. The reconsideration was explained in a public memo. Ann Arrington declared her Nilson tie at a Pleasant View meeting in 2022.</td><td>A county commissioner's disclosure on Nilson items, in the minutes reviewed. The people behind Nordic Management Trust. Who signs the agreements for Nilson Land Holdings. Whether RAMP board members stepped back from park grants.</td></tr>
+<tr><td>Financial accountability</td><td>The $22,500 must be paid before a plat is recorded. 60% of the new Riverbend homes carry an owner-occupancy rule and a price cap. Staff questioned the $1.2 million land value and recommended keeping the $675,000 Bitton/Herrick obligation separate; the final agreement does not release it.</td><td>A public ledger of $7,500 donations received and spent. An appraisal of the park land. Who pays the $500,000–$700,000 riverbank repair in the final version.</td></tr>
+<tr><td>Environmental impact</td><td>New homes are placed outside the Weber River corridor. About 19.5 acres along the river go into public ownership. The Nov. 10 draft required a developer-paid riverbank plan.</td><td>The riverbank section in the Nov. 20 version. Habitat restoration (staff noted the land-only donation includes none). The county-held farmland conservation easement is released.</td></tr>
+</table>
+<p class="hc-note">Sources: <a href="https://www.utah.gov/pmn/files/1512087.pdf">Nov. 10 packet</a>; <a href="https://www.webercountyutah.gov/commission/documents/uploads/11-20-26%20--%20(WEXH)%20Riverbend%20Rezone%20--%20Memo%20to%20CC.pdf">Nov. 20 agreement</a>; Pleasant View minutes, May 10, 2022.</p>
+
+<h3>3. The laws that apply</h3>
+<ul class="card-list">
+<li><strong>County officers:</strong> an officer who is an officer, director, agent, employee or owner of a business that does business with the county must disclose that interest to the board right before it is discussed, and the disclosure goes in the minutes (Utah Code 17-70-506, formerly 17-16a-7; <a href="https://codes.findlaw.com/ut/title-17-counties/ut-code-sect-17-16a-7/">text</a>; <a href="https://webercountyutah.gov/HR/policies/disclosure-duties-applicable-to-all-county-officers.pdf">2025 renumbering</a>). The section is written about the officer's own job or ownership. It does not mention a relative's job.</li>
+<li><strong>City officers:</strong> the same rule applies to city council members and mayors (Utah Code 10-3-1307; <a href="https://codes.findlaw.com/ut/title-10-utah-municipal-code/ut-code-sect-10-3-1307/">text</a>). It also does not mention a relative's job.</li>
+<li><strong>Disclosure forms:</strong> elected officeholders also file conflict-of-interest disclosures under Utah Code 20A-11-1604. In 2024 the Legislature passed and the governor signed H.B. 80, "Candidate and Officeholder Disclosure Modifications," which changed those rules (<a href="https://le.utah.gov/~2024/bills/static/HB0080.html">bill status</a>).</li>
+<li><strong>RAMP:</strong> the RAMP tax is a county option sales tax for recreational, cultural and zoological facilities and organizations (Utah Code Title 59, Chapter 12, Part 7; <a href="https://le.utah.gov/xcode/Title59/Chapter12/C59-12-P7_1800010118000101.pdf">text</a>).</li>
+<li><strong>Park donations and impact fees:</strong> the Riverbend agreement calls the $22,500 a voluntary donation and says it "is not a fee or exaction imposed by the County or Park District" (Section 8.8.1, <a href="https://www.webercountyutah.gov/commission/documents/uploads/11-20-26%20--%20(WEXH)%20Riverbend%20Rezone%20--%20Memo%20to%20CC.pdf">Nov. 20 agreement</a>). Impact fees fall under the Utah Impact Fees Act (Utah Code Title 11, Chapter 36a); staff noted that collected impact fees generally must be spent or encumbered within six years (Section 11-36a-602; <a href="https://www.utah.gov/pmn/files/1512087.pdf">Nov. 10 packet</a>).</li>
+</ul>
+<p><strong>Laws that may need a further look:</strong> none of the disclosure sections above mentions a sibling's or child's job with a company before the board. No state law we found requires a county to post a running ledger of voluntary park donations. Readers who want either changed can ask their legislators.</p>
+
+<h2>Questions to ask, and to whom</h2>
+<table>
+<tr><th>Question</th><th>Who can answer</th></tr>
+<tr><td>Other West Weber rezones, including Winston Park, Bitton/Herrick and Longhorn, agreed to $7,500 a lot for parks. Why does Riverbend pay $22,500 in cash for up to 72 homes?</td><td>Weber County Commission</td></tr>
+<tr><td>What written county rule or policy decides when a developer can give land instead of the $7,500, and where is it posted?</td><td>Weber County Commission</td></tr>
+<tr><td>Staff said much of the 19.5 acres was already protected from building and partly in the floodplain. What new public benefit did the commission count when it accepted that land in place of cash?</td><td>Weber County Commission</td></tr>
+<tr><td>Will the same deal be offered to every developer who asks? If not, how does the county decide?</td><td>Weber County Commission</td></tr>
+<tr><td>Will Riverbend buyers see lower lot or home prices because the developer paid less for parks? The agreement caps 60% of the new homes at a $400,000 base price; what about the other 40%? Did the county ask for anything in return?</td><td>Weber County Commission; Nilson Homes sales office (buyers can ask)</td></tr>
+<tr><td>What lot count did staff use to compare Riverbend's land against $7,500 a lot?</td><td>Weber County Planning</td></tr>
+<tr><td>Has any other West Weber developer had its $7,500 cut or replaced with land? Which ones, and what did they give instead?</td><td>Weber County Planning</td></tr>
+<tr><td>Who signed the request to drop the $7,500, and is it in the public file?</td><td>Weber County Planning</td></tr>
+<tr><td>Did the district agree to take this land without the riverbank repair or any park improvements?</td><td>Taylor West Weber Park District</td></tr>
+<tr><td>What will it cost to make this land a usable park, and where will that money come from: property taxes, RAMP grants or something else?</td><td>Taylor West Weber Park District</td></tr>
+<tr><td>Should a voluntary park donation that the county asks of most developers be tracked and posted publicly, so residents can see who paid and who didn't?</td><td>Your state legislators</td></tr>
+<tr><td>What is Nilson Homes' role in the Bennet development, where its government relations director presented the Bennet Addition on Oct. 6, 2026?</td><td>Weber County Planning (application file)</td></tr>
+<tr><td>Will Westbridge, Bennet or other Nilson land be inside the new West Weber Public Infrastructure District, and who will pay its debt?</td><td>Utah Inland Port Authority; Weber County Economic Development</td></tr>
+<tr><td>Who will pay to repair the riverbank riprap now that the Nov. 20 agreement has no riverbank section?</td><td>Weber County Commission; County Engineer; Taylor West Weber Park District</td></tr>
+<tr><td>Will Riverbend's park land need RAMP sales-tax money to be usable, and will any RAMP board member who works for Nilson step back from those grants?</td><td>Weber County RAMP office; Weber County Commission</td></tr>
+<tr><td>Who is behind Nordic Management Trust? State filings name only the law firm's address and the organizer, Bryant W. Jensen.</td><td>Nordic Management LLC, through its registered agent, Fabian &amp; Clendenin; Weber County Recorder (who signs deeds)</td></tr>
+<tr><td>Why were the Nilson land companies set up to be managed by a trust, instead of by named people?</td><td>Nordic Management LLC; Nilson Homes; Weber County Planning (who signs applications)</td></tr>
+<tr><td>Is the Bruce Nilson who sat on the Western Weber Planning Commission (2020–2021) the Bruce Nilson who founded Nilson Homes?</td><td>Weber County Planning Division; Weber County Commission (appointment resolutions)</td></tr>
+<tr><td>Who signs for Nordic Management LLC and Nordic Management Trust on deeds and development agreements?</td><td>Weber County Recorder (deeds); Weber County Planning (application owner signatures)</td></tr>
+<tr><td>Which of the 52 Nordic-managed companies own land in the Westbridge, Plain City and West Weber areas?</td><td>Weber County Recorder and Assessor</td></tr>
+<tr><td>Has any commissioner disclosed a family, job or money tie to Nilson companies before voting on them?</td><td>Weber County Clerk/Auditor (conflict-of-interest filings, minutes)</td></tr>
+<tr><td>Were RAMP grants given to parks in or next to Nilson developments, and did any board member step back?</td><td>Weber County RAMP office (grant awards and minutes)</td></tr>
+<tr><td>How much $7,500 park money has been collected from Nilson projects, and who holds it?</td><td>Weber County Planning; West Warren and Taylor West Weber park districts</td></tr>
+<tr><td>Who enforces the price caps on JDC Ranch's "attainable" homes, and how?</td><td>Weber Housing Authority; Weber County Commission</td></tr>
+</table>
+
+<h2 id="words">Words to know</h2>
+<ul>
+<li><strong>LLC manager:</strong> the person or company that runs a limited liability company. A company can be the manager of another company.</li>
+<li><strong>Trust:</strong> an arrangement where a trustee holds property for others. Utah doesn't make a trust list its trustees or beneficiaries in business filings.</li>
+<li><strong>Registered agent:</strong> the person or firm a company names to receive legal papers.</li>
+<li><strong>RAMP:</strong> Weber County's Recreation, Arts, Museums and Parks sales tax and the boards that recommend how it's spent.</li>
+<li><strong>Park donation:</strong> money or land a developer agrees, in a development agreement, to give for parks, often $7,500 a home in West Weber.</li>
+<li><strong>Consent item:</strong> a routine item approved with others in one vote, without separate discussion.</li>
+<li><strong>Annexation:</strong> moving land from the county into a city.</li>
+</ul>
+
+<h2 id="updates">Updates since posting</h2>
+<ul>
+<li><strong>Dec. 6, 2026 (later):</strong> Added the Bennet LLC deed record (Entry #3400311, Jan. 8, 2026) to the Gibson section, and links from each person's card to the Hive Encyclopedia.</li>
+<li><strong>Dec. 6, 2026:</strong> Posted.</li>
+</ul>
+
+<h2 id="behind">Behind this piece</h2>
+<div class="hs-counter"><div><div class="n">50+</div><div class="l">Sources listed</div></div><div><div class="n">14</div><div class="l">People profiled</div></div><div><div class="n">31</div><div class="l">Timeline entries</div></div><div><div class="n">6</div><div class="l">Ties still being checked</div></div></div>
+<p class="dates">Posted Dec. 6, 2026. Built from the state business registry, county and city minutes and resolutions, county surveys, campaign finance filings, an obituary, and the Hive's May–June 2026 reporting.</p>
+</div>
+
+<div class="box tipbox" id="tips">
+<strong>Have proof of a relationship we've missed?</strong> If you have a public record that shows a family, business or board tie send it to us. Obituaries, marriage records, business filings, deeds and minutes all help. We never name tipsters, and we don't use your personal information unless you tell us we may.
+<p style="margin:12px 0 0"><a class="tipbtn" href="https://forms.gle/sirNe75nnm3ErxUH6" target="_blank" rel="noopener">Send a tip or a record →</a> &nbsp; <span style="font:14px Inter,sans-serif;color:#5b5850">or email webercountyhive@gmail.com</span></p>
+</div>
+
+<div id="sources">
+<details>
+<summary>Sources</summary>
+<ul>
+<li>Utah Division of Corporations business registry (businessregistration.utah.gov): Nordic Management LLC and companies listing it as manager, read Dec. 6, 2026; Nordic Management LLC Certificate of Organization, filed Feb. 4, 2025</li>
+<li><a href="https://www.webercountyutah.gov/news/documents/2025-plain-city-resolution-annexation.pdf">Weber County, Plain City annexation resolution and Exhibit A (2025)</a></li>
+<li><a href="https://webercountyutah.gov/commission/documents/minutes/min_09302025.pdf">Weber County Commission minutes, Sept. 30, 2025</a></li>
+<li><a href="https://www.webercountyutah.gov/commission/documents/uploads/1-February%206,%202024%20Agenda.docx">Weber County Commission agenda, Feb. 6, 2024</a> and <a href="https://www3.co.weber.ut.us/min_pdf/min_02062024.pdf">minutes</a></li>
+<li><a href="https://www.utah.gov/pmn/files/1372631.pdf">Weber County Commission minutes, Aug. 12, 2025</a></li>
+<li><a href="https://www.webercountyutah.gov/commission/documents/uploads/G5%20%20%20min0203%202026.pdf">Weber County Commission minutes, Feb. 3, 2026</a></li>
+<li><a href="https://webercountyutah.gov/commission/documents/uploads/I2%20JDC%20Ranch%20ZMA%202024-07%20sr_CC.pdf">JDC Ranch staff report, July 30, 2024</a>; <a href="https://webercountyutah.gov/planning/documents/uploads/WWPC%2007-09-24.pdf">July 9, 2024 packet</a></li>
+<li><a href="https://www.webercountyutah.gov/planning/documents/uploads/2021%20WWPC%20Nov%209%20Packet.pdf">Western Weber Planning Commission, Oct. 12, 2021 minutes (Nov. 9, 2021 packet)</a></li>
+<li><a href="https://www.webercountyutah.gov/planning/documents/uploads/2020-WWPC_Nov_10_Final.pdf">Western Weber Planning Commission minutes, Nov. 10, 2020</a>; <a href="https://www.webercountyutah.gov/planning/documents/uploads/2021-WWPC_Jan_12-%20Final.pdf">Jan. 12, 2021</a>; <a href="https://www.webercountyutah.gov/planning/documents/uploads/2021-WWPC%20-%20May%2011_Approved.pdf">May 11, 2021</a></li>
+<li><a href="https://www3.webercountyutah.gov/planning/documents/uploads/04-14-26%20minutes_Approved.pdf">Weber County Planning Commission minutes, Apr. 14, 2026</a>; <a href="https://www.utah.gov/pmn/files/1483653.pdf">Aug. 4, 2026</a></li>
+<li>RAMP appointment resolutions: <a href="https://www.webercountyutah.gov/commission/documents/uploads/H1RAMP%20Appointments%202020.docx">2020</a>, <a href="https://www.webercountyutah.gov/commission/documents/uploads/G1%20RAMP%20Appointments%202023%20resolution.docx">2023</a>, <a href="https://webercountyutah.gov/commission/documents/uploads/H1%20%20RAMP%20Appointments%202025%20resolution.pdf">Sept. 24, 2024</a>; <a href="https://www.utah.gov/pmn/sitemap/notice/938349.html">RAMP renewal notice</a></li>
+<li>Winston Park: <a href="https://www.webercountyutah.gov/commission/documents/uploads/10-31-24%20-%20CC%20Memo%20WEXHIBITS%20-%20Winston%20Park%20DA%20Reconsideration.pdf">county memo and development agreement, Oct. 31, 2024</a>; <a href="https://cpo.soar.com/articles/1529795/Utah/Winston-Park-Development-Faces-Controversial-Rezone-Proposal">June 2024 meeting summary</a>; <a href="https://www.zillow.com/community/winston-park/32201694_plid/">listing</a></li>
+<li><a href="https://webercountyutah.gov/planning/documents/uploads/2024%20AR%20%20June%2026%20Adm%20Review%20Minutes.pdf">Administrative review minutes, June 26, 2024</a> (earlier $2,000/$2,500 donations)</li>
+<li><a href="https://webercountyutah.gov/mounts/surveyorimages/Published%20Data/Filed%20Record%20of%20Surveys/8116.pdf">Weber County filed survey #8116 (Hooper), July 2025</a></li>
+<li>Board seats: <a href="https://webercountyutah.gov/commission/documents/uploads/LMSA%20Resolution%20-%20Midterm%20Vacancy%20October%202024.docx">LMSA resolution, Oct. 2024</a>; <a href="https://www.webercountyutah.gov/commission/documents/uploads/G3%20%20Central%20Weber%20Sewer%20Improvement%20District%20-%2001-2023.docx">Central Weber Sewer resolution, 2023</a>; <a href="https://www.utah.gov/pmn/sitemap/publicbody/3732.html">Taylor West Weber Water board page</a></li>
+<li><a href="https://www.utah.gov/pmn/files/1403223.pdf">Pleasant View City Council minutes, Jan. 13, 2026</a>; <a href="https://farrwestcity.net/community-reinvestment-agency.html">Farr West CRA page</a></li>
+<li>News: <a href="https://www.standard.net/news/local/2022/dec/13/nilson-homes-pursuing-725-home-development-in-northern-weber-county/">Standard-Examiner, Dec. 13, 2022</a>; <a href="https://www.standard.net/news/local/2022/dec/21/weber-county-725-unit-housing-development-gets-green-light/">Dec. 21, 2022</a>; <a href="https://www.kuer.org/politics-government/2024-10-31/gov-cox-wants-35-000-new-starter-homes-the-first-12-are-underway-in-weber-county">KUER, Oct. 31, 2024</a>; <a href="https://kutv.com/news/eye-on-your-money/utah-developer-builds-smaller-homes-with-smaller-price-tags">KUTV</a></li>
+<li>Nilson profiles and listings: <a href="https://about.me/jednilson">Jed Nilson</a>; <a href="https://mapquest.com/us/utah/nilson-homes-363019063">Nilson Homes listing</a>; <a href="https://www.builderonline.com/firms/nilson-homes_o">Builder 100</a>; <a href="https://southwebercity.gov/wp-content/uploads/1-PC-2018-09-13-Packet.pdf">South Weber packet, 2018</a></li>
+<li>Campaign finance: <a href="https://disclosures.utah.gov/">state filings</a> and <a href="https://disclosures.utah.gov/Municipal">county/city filings</a>, pulled by the Hive in 2026</li>
+<li>State lobbyist register: <a href="https://lobbyist.utah.gov/Search/PublicSearch">lobbyist.utah.gov</a></li>
+<li>The Hive's earlier reporting: Nine Years of Silence (June 10, 2026), Corporate Layering (June 2026), and research notes from May–June 2026, including Sharon Bolos's message, Kathleen Grose Arrington's obituary, Nilson Homes' April 2026 anniversaries post, and West Haven City Council minutes 2015–2018</li>
+<li>Related Hive pages: <a href="https://weber-county-hive.github.io/Transparency/westbridge-meadows.html">Westbridge Meadows</a> · <a href="https://weber-county-hive.github.io/Transparency/nilson-foundation.html">Nilson Foundation</a> · <a href="https://weber-county-hive.github.io/PIDS-Utah/west-weber-7500-black-pine.html">$7,500 a Home</a> · <a href="gibson-family.html">The Gibson Family</a></li>
+</ul>
+</details>
+</div>
+</main>
+<div class="hbx-shelfwrap"><div class="in"><div class="hbx-shelf" id="hbx-shelf"></div></div></div>
+<div class="hb-foot"><img src="hive-bee.png" alt=""><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-tag">Independent &middot; Accountability &middot; Journalism</span><p class="hb-line">The Weber County Hive and Utah Hive Politics: the people's publication. We investigate what's best for the public as a whole, not for any party or special interest group. We report public records. You decide.</p><p class="hb-tips"><a class="hb-btn" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">Send a tip</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html">Tips we checked</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">See a mistake? Tell us</a></p><p class="hb-small">We never name tipsters. When we correct a page, the fix and its date are shown on the page.</p><p class="hb-small"><a href="index.html">Political Pedigrees home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">Master Index (Hive library)</a> · <a href="https://webercountyhive.substack.com/">Read on Substack</a></p></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+var mapMade=false;
+function makeMap(){
+  if(mapMade) return; mapMade=true;
+  try{
+    var map=L.map('map').setView([41.22,-112.02],10);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'&copy; OpenStreetMap'}).addTo(map);
+    [[41.290,-112.060,'JDC Ranch, about 2850 W 2600 N, Plain City area (approximate)'],[41.300,-112.075,'Plain City annexation, Section 2 (approximate)'],[41.205,-112.130,'Westbridge Meadows area, West Weber (approximate)'],[41.243,-112.075,'Riverbend Farms, 828 S 3600 W (approximate)'],[41.242,-112.090,'Bitton Estates, about 800 S 4100 W (approximate)'],[41.168,-112.120,'Hooper survey site, 5688 S 5900 W (approximate)'],[41.300,-111.990,'Harrisville Fields (approximate)'],[41.135,-111.930,'Riverwood, South Weber (approximate)'],[41.205,-112.050,'West Haven City Hall (approximate)'],[41.297,-112.027,'Farr West City Hall'],[41.318,-111.993,'Pleasant View City Hall'],[41.223,-111.973,'Weber Center, county offices'],[40.767,-111.891,'95 S State St, Salt Lake City: Nordic Management address']].forEach(function(p){L.marker([p[0],p[1]]).addTo(map).bindPopup(p[2]);});
+  }catch(e){}
+}
+function showView(v){
+  document.getElementById('view-short').hidden = v!=='short';
+  document.getElementById('view-deep').hidden = v!=='deep';
+  document.querySelectorAll('.viewswitch button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-view')===v)});
+  if(v==='deep'){ makeMap(); if(window.drawMermaid) window.drawMermaid(); }
+  try{history.replaceState(null,'',v==='deep'?'#in-depth':'#short');}catch(e){}
+}
+document.querySelectorAll('[data-view],[data-scroll-to]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var v=b.getAttribute('data-view'), t=b.getAttribute('data-scroll-to');
+    if(v) showView(v);
+    var el=document.getElementById(t || 'top');
+    if(t==='sources'){ var d=el.querySelector('details'); if(d) d.open=true; }
+    if(el) el.scrollIntoView({behavior:'smooth'});
+  });
+});
+if(location.hash==='#in-depth') showView('deep');
+</script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+mermaid.initialize({startOnLoad:false,theme:'base',themeVariables:{fontSize:'22px',primaryColor:'#f6e3b8',lineColor:'#3a4a2a'}});
+var done=false;
+window.drawMermaid=function(){ if(done) return; done=true; mermaid.run({querySelector:'.mermaid'}); };
+if(!document.getElementById('view-deep').hidden) window.drawMermaid();
+</script>
+<script src="pp-shelf.js?v=1"></script>
+<script data-goatcounter="https://weberhive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
