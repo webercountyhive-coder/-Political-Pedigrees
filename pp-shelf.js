@@ -130,3 +130,27 @@ var HBX = {
   var showTop = function () { top.style.display = window.scrollY > 900 ? "block" : "none"; };
   window.addEventListener("scroll", showTop, { passive: true }); showTop();
 })();
+
+/* Dec. 16, 2026: dark/light switch + fold the header's section links */
+(function () {
+  var root = document.documentElement, KEY = "pp-theme", saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  var dark = saved ? saved === "dark" : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  var btn = document.createElement("button");
+  btn.type = "button"; btn.className = "pp-theme";
+  function apply(d) {
+    if (d) root.setAttribute("data-theme", "dark"); else root.removeAttribute("data-theme");
+    btn.textContent = d ? "☀ Light mode" : "☾ Dark mode";
+    btn.setAttribute("aria-label", d ? "Switch to light mode" : "Switch to dark mode");
+  }
+  apply(dark);
+  btn.addEventListener("click", function () { dark = !dark; apply(dark); try { localStorage.setItem(KEY, dark ? "dark" : "light"); } catch (e) {} });
+  document.body.appendChild(btn);
+  var row = document.querySelector("header.site .navrow");
+  if (row && !row.closest("details")) {
+    var d = document.createElement("details"); d.className = "pp-jump";
+    var s = document.createElement("summary"); s.textContent = "Jump to a section (tap to open)";
+    row.parentNode.insertBefore(d, row); d.appendChild(s); d.appendChild(row);
+    row.addEventListener("click", function (e) { if (e.target.closest("button")) d.open = false; });
+  }
+})();

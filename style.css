@@ -209,3 +209,41 @@ details summary{font-size:18px}
 .card-list li{margin:0 0 10px;line-height:1.55}
 .card-list li:last-child{margin-bottom:0}
 .card p{margin:0 0 8px}
+
+/* ===== Dec. 16, 2026: newest Hive look (white, clean) + dark/light mode + folded section links ===== */
+:root{--paper:#ffffff;--paper-card:#ffffff;--paper-card-2:#f2f5f0;--border:#d9e0d4;--ink:#15201a;--ink-dim:#4d584f;--ink-dimmer:#6f7a70;--accent:#2f6b49;--soft:#f2f5f0}
+nav.crumbs{background:var(--soft)}
+.box{border-radius:10px;box-shadow:0 1px 3px rgba(20,32,26,.06)}
+.card{border-radius:10px;box-shadow:0 1px 3px rgba(20,32,26,.06)}
+table{background:var(--paper-card);border:1px solid var(--border);border-radius:8px;overflow:hidden}
+.hs-short,.hs-pages,.hs-fig,.hs-flip,.hs-qa div,.hs-cards a,.hs-toc a{background:var(--soft);border-color:var(--border);color:var(--ink)}
+.hs-short,.hs-qa div{border-left-color:var(--accent)}
+.hs-flip,.hs-cards a{border-top-color:var(--accent)}
+.hs-plain{background:var(--soft);border:1px solid var(--accent);border-radius:10px}
+.hs-btn{background:var(--accent)}
+.hs-qa b{color:var(--accent)}
+.hs-bars .fl{background:var(--accent)}
+.hs-pages .hs-k,.hs-pages small,.hs-flip .fh,.hs-cards a span,.hs-fig .sub,.hs-updates{color:var(--ink-dim)}
+.hs-pages li.cur a{color:var(--ink)}
+/* folded section links in the header */
+details.pp-jump{background:transparent;border:1px solid rgba(217,164,65,.75);border-radius:12px;padding:0;margin:16px 0 0;max-width:640px}
+details.pp-jump summary{color:#f6efd6;font:600 15px Inter,sans-serif;padding:9px 16px;list-style:none}
+details.pp-jump summary::-webkit-details-marker{display:none}
+details.pp-jump summary::after{content:" ▾";color:var(--gold)}
+details.pp-jump[open] summary::after{content:" ▴"}
+details.pp-jump .navrow{margin:0;padding:4px 12px 12px}
+/* dark/light switch */
+.pp-theme{position:fixed;left:14px;bottom:14px;z-index:60;font:700 15px Inter,sans-serif;padding:10px 15px;border-radius:24px;border:2px solid var(--gold);background:#232c19;color:#f6efd6;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+@media print{.pp-theme{display:none}}
+/* dark mode */
+html[data-theme="dark"]{--paper:#0f140f;--paper-card:#171e16;--paper-card-2:#1d261b;--soft:#1d261b;--border:#33402f;--ink:#ebefe6;--ink-dim:#b9c2b3;--ink-dimmer:#8f998a;--link:#9fd3ad;--accent:#7cc49a;--ok-bg:#1f3b27;--ok:#bfe6c8;--chk-bg:#3a3014;--chk:#f1d58e;color-scheme:dark}
+html[data-theme="dark"] h3,html[data-theme="dark"] summary{color:#cfe3c4}
+html[data-theme="dark"] .viewswitch button,html[data-theme="dark"] .tagbar button{background:var(--paper-card);color:#cfe3c4;border-color:#5d7a4c}
+html[data-theme="dark"] .viewswitch button.on,html[data-theme="dark"] .tagbar button.on{background:#3a4a2a;color:#fff}
+html[data-theme="dark"] .hs-btn{color:#0f140f!important}
+html[data-theme="dark"] .mermaid,html[data-theme="dark"] .treecard{background:#ffffff;color:#15201a}
+html[data-theme="dark"] .treecard .legend{color:#4d584f}
+html[data-theme="dark"] .hbx-tool,html[data-theme="dark"] .hbx-jump,html[data-theme="dark"] details.hbx-jump{background:var(--paper-card)!important;color:var(--ink)!important;border-color:var(--border)}
+html[data-theme="dark"] .hbx-jump a,html[data-theme="dark"] .hbx-jump summary{color:var(--ink)!important}
+html[data-theme="dark"] .tipbtn{background:#5d7a4c}
+html[data-theme="dark"] .box,html[data-theme="dark"] .card{box-shadow:none}
